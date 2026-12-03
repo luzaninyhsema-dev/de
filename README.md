@@ -12,3 +12,4 @@
 - [Командный_Сайт](https://github.com/RobertFreemen/Teamcomade_site.git)
 - [Репозиторий_преподователя](https://github.com/rurewa/imfua)
 - [Docker](/Docker.md)
+- [Лабораторная работа Ngnix](/Docker/README.md)
