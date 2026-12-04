@@ -20,7 +20,7 @@ docker rm -f $(docker ps -aq)
 ```shell
 docker volume prune -a
 ```
-можно удалить образы и кеш сборок в Docker:й
+можно удалить образы и кеш сборок в Docker:
 
 Удаляем все образы
 ```shell
