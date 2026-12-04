@@ -8,8 +8,18 @@
 - [Bashcli](/bashcli.md)
 - [BashScript](/Scripts/BashScript.md)
 - [Git](/git.md)
-- [Репозиторий с сайтом](https://github.com/luzaninyhsema-dev/my-web-site.git)
-- [Командный_Сайт](https://github.com/RobertFreemen/Teamcomade_site.git)
-- [Репозиторий_преподователя](https://github.com/rurewa/imfua)
+- [Репозиторий преподователя](https://github.com/rurewa/imfua)
 - [Docker](/Docker.md)
+# Самостоятельные работы
+
+## Навигация
+
+- [Репозиторий с сайтом](https://github.com/luzaninyhsema-dev/my-web-site.git)
+- [Командный Сайт](https://github.com/RobertFreemen/Teamcomade_site.git)
+
+# Лабораторные работы
+
+## Навигация
+
 - [Лабораторная работа Ngnix](/Docker/README.md)
+- [Лабораторная работа по Welcome-to-Docker](/Welcome-to-Docker/README.md)
