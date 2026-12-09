@@ -23,5 +23,4 @@
 
 ## Навигация
 
-- [Лабораторная работа Ngnix](/Docker/README.md)
-- [Лабораторная работа по Welcome-to-Docker](/Welcome-to-Docker/README.md)
+[Лабораторные работы](/Dockers/README.md)
