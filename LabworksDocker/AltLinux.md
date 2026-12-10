@@ -2,12 +2,7 @@
 
 - > ## Для выполнения этого задания используйте WSL или любой другой Linux!
 
-Выполняем все этапы работы с проектом по примеру с [Nginx](/Docker/README.md)
-
-- > Никогда в разработке не используйте русские имена файлов и каталогов!
-- > Никогда в разработке не используйте пробелы и спец.символы в именах файлов и каталогов!
-- > Перед созданием проекта убедитесь, что порт, который собираетесь использовать не занят другим приложением!
-- > Создание проекта лучше начать с "чистого листа", предварительно остановив и удалив все другие контейнеры и образы!
+Выполняем все этапы работы с проектом по примеру с [Nginx](/LabworksDocker/Nginx.md)
 
 ### 1. Подготовка
 
@@ -45,7 +40,7 @@ docker builder prune -a
 ```shell
 docker pull alt:sisyphus
 ```
-![](/AltLinux/img/alt.PNG)
+![](/LabworksDocker/img/alt.PNG)
 Запускаем и используем
 ```shell
 docker run -ti --rm --name alt alt:sisyphus /bin/bash
@@ -54,12 +49,12 @@ docker run -ti --rm --name alt alt:sisyphus /bin/bash
 ```shell
 apt-get update && apt-get install fastfetch
 ```
-![](/AltLinux/img/fast.PNG)
+![](/LabworksDocker/img/fast.PNG)
 Запускаем Fastfetch
 ```shell
 fastfetch
 ```
-![](/AltLinux/img/FastLinux.PNG)
+![](/LabworksDocker/img/FastLinux.PNG)
 Выходим из контейнера с Alt
 ```shell
 exit

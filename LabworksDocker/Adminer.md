@@ -4,7 +4,7 @@
 
 - > ## Для выполнения этого задания используйте WSL или любой другой Linux или Mac!
 
-Выполняем все этапы работы с проектом по примеру с [Nginx](/Docker/README.md)
+Выполняем все этапы работы с проектом по примеру с [Nginx](/LabworksDocker/Nginx.md)
 
 ***
 
@@ -52,11 +52,11 @@ docker run -d \
   -p 8084:8080 \
   adminer:latest
 ```
-- ![](/Adminer/img/admin.PNG)
+- ![](/LabworksDocker/img/admin.PNG)
 
 - [Открываем в браузере: http://localhost:8084](http://localhost:8084)
 
-- ![](/Adminer/img/Browseradmin.PNG)
+- ![](/LabworksDocker/img/Browseradmin.PNG)
 Необязательно: при необходимости из этого же образа создаём ещё один контейнер:
 ```shell
 docker run -d \

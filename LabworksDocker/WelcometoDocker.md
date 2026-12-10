@@ -49,7 +49,7 @@ netstat -aon | findstr :8088
 docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 ```
 [открыть http://localhost:8088 в браузере](http://localhost:8088)
-![](/Welcome-to-Docker/img/OpenContainer.PNG)
+![](/LabworksDocker/img/OpenContainer.PNG)
 
 Заходим в контейнер
 ```shell
@@ -69,11 +69,11 @@ cat /etc/os-release
 ```shell
 top
 ```
-![](/Welcome-to-Docker/img/top.PNG)
+![](/LabworksDocker/img/top.PNG)
 ```shell
 tree
 ```
-![](/Welcome-to-Docker/img/tree.PNG)
+![](/LabworksDocker/img/tree.PNG)
 
 Обновляем источники приложений
 ```shell
@@ -87,7 +87,7 @@ apk add fastfetch
 ```shell
 fastfetch
 ```
-![](/Welcome-to-Docker/img/fastfetchwtd.PNG)
+![](/LabworksDocker/img/fastfetchwtd.PNG)
 Выходим из контейнера
 ```shell
 exit

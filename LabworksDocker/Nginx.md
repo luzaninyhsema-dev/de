@@ -5,14 +5,14 @@
 ```Bash
 docker version
 ```
-![](/Docker/img/DockerVersion.PNG)
+![](/LabworksDocker/img/DockerVersion.PNG)
 
 ## Подготовка Docker
 - Проверка, есть ли установленные контейнеры
 ```Bash
 docker ps -a
 ```
-![](/Docker/img/docker-ps-a.PNG)
+![](/LabworksDocker/img/docker-ps-a.PNG)
 ---
 - останавливаем и удаляем ненужные контейнеры
 ```Bash
@@ -20,73 +20,73 @@ docker stop $(docker ps -q)
 
 docker container prune
 ```
-![](/Docker/img/DeleteContainers.PNG)
+![](/LabworksDocker/img/DeleteContainers.PNG)
 ---
 - Убеждаемся, что все контейнеры удалены
 ```Bash
 docker ps -a
 ```
-![](/Docker/img/AllContainersDeleted.PNG)
+![](/LabworksDocker/img/AllContainersDeleted.PNG)
 
 ## Получение Готового образа Ngnix
 - Нахождение нужного образа
 ```Bash
 docker search Ngnix
 ```
-![](/Docker/img/Search.PNG)
+![](/LabworksDocker/img/Search.PNG)
 ---
 - Получение, создание и запуск Ngnix
 ```Bash
 docker run -d --name my-nginx -p 81:80 nginx
 ```
-![](/Docker/img/CreateNgnix.PNG)
+![](/LabworksDocker/img/CreateNgnix.PNG)
 ---
 - Загруженный образ
 ```Bash
 docker images
 ```
-![](/Docker/img/ImagesNgnix.PNG)
+![](/LabworksDocker/img/ImagesNgnix.PNG)
 ---
 - Показ рабочего Ngnix
 ```Bash
 curl http://localhost:81/
 ```
-![](/Docker/img/PokazNgnix.PNG)
+![](/LabworksDocker/img/PokazNgnix.PNG)
 ---
 -  Получение информация по загруженному образу
 ```Bash
 docker inspect nginx
 ```
-![](/Docker/img/InfoNgnix.PNG)
+![](/LabworksDocker/img/InfoNgnix.PNG)
 - Остановка контейнера:
 ```Bash
 docker stop my-nginx
 ```
-![](/Docker/img/StopNgnix.PNG)
+![](/LabworksDocker/img/StopNgnix.PNG)
 
 - Перезапуск контейнера по имени
 ```Bash
 docker restart my-nginx
 ```
-![](/Docker/img/RestartNgnixName.PNG)
+![](/LabworksDocker/img/RestartNgnixName.PNG)
 
 - Перезапуск контейнера по айди
 ```Bash
 docker restart id_контейнера
 ```
-![](/Docker/img/RestartNgnixID.PNG)
+![](/LabworksDocker/img/RestartNgnixID.PNG)
 
 ## Проверка работы контейнера
 - Показ наличия загруженного файла образа
 ```Bash
 docker images
 ```
-![](/Docker/img/LoadImages.PNG)
+![](/LabworksDocker/img/LoadImages.PNG)
 - Показ только запущенных контейнеров
 ```Bash
 docker ps
 ```
-![](/Docker/img/PokazKontainer.PNG)
+![](/LabworksDocker/img/PokazKontainer.PNG)
 - Показ всех контейнеров
 ```Bash
 docker ps -a
@@ -98,70 +98,70 @@ docker ps -a
 ```Bash
 docker ps -a
 ```
-![](/Docker/img/VceKontainera.PNG)
+![](/LabworksDocker/img/VceKontainera.PNG)
 - Подробности о контейнере
 ```Bash
 docker inspect my-nginx
 ```
-![](/Docker/img/podrob.PNG)
+![](/LabworksDocker/img/podrob.PNG)
 - Запуск мониторинга контейнеров
 ```Bash
 docker stats
 ```
-![](/Docker/img/stats.PNG)
+![](/LabworksDocker/img/stats.PNG)
 - Получение лога контейнера
 ```Bash
 docker logs my-nginx
 ```
-![](/Docker/img/logs.PNG)
+![](/LabworksDocker/img/logs.PNG)
 - Показ логов в режиме ожидания
 ```Bash
 docker logs -f my-nginx
 ```
-![](/Docker/img/waitlogs.PNG)
+![](/LabworksDocker/img/waitlogs.PNG)
 #### Управление контейнером
 - Остановка контейнера
-![](/Docker/img/pyskai.PNG)
+![](/LabworksDocker/img/pyskai.PNG)
 - Снова запуск контейнера
-![](/Docker/img/start.PNG)
+![](/LabworksDocker/img/start.PNG)
 - Перезапуск контейнера
-![](/Docker/img/restart.PNG)
+![](/LabworksDocker/img/restart.PNG)
 - Заход в контейнер
 ```Bash
 docker exec -it my-nginx bash
 ```
-![](/Docker/img/input.PNG)
+![](/LabworksDocker/img/input.PNG)
 - выполнение некоторых команд Linux в контейнере. Получение информации об ОС контейнера
 ```Bash
 uname -a
 ```
-![](/Docker/img/uname.PNG)
+![](/LabworksDocker/img/uname.PNG)
 - Получение большей информации об ОС контейнера
 ```Bash
 cat /etc/os-release
 ```
-![](/Docker/img/moreuname.PNG)
+![](/LabworksDocker/img/moreuname.PNG)
 - Установка **Fastfetch**
 ```Bash
 apt update && apt install -y fastfetch
 ```
-![](/Docker/img/fastfetchinst.PNG)
+![](/LabworksDocker/img/fastfetchinst.PNG)
 - Запуск Fastfetch
-![](/Docker/img/fastfetch.PNG)
+![](/LabworksDocker/img/fastfetch.PNG)
 - Установка ещё нескольких приложений внутри Docker-Контейнера
 ```Bash
 apt update && apt install -y fastfetch htop inxi cmatrix hollywood caca-utils mc micro
 ```
-![](/Docker/img/install.PNG)
+![](/LabworksDocker/img/install.PNG)
 Позапускаем отдельно друг от друга:
 - htop
-![](/Docker/img/htop.PNG)
+![](/LabworksDocker/img/htop.PNG)
 - cmatrix
-![](/Docker/img/cmatrix.PNG)
+![](/LabworksDocker/img/cmatrix.PNG)
 - cacafire
-![](/Docker/img/cacafire.PNG)
+![](/LabworksDocker/img/cacafire.PNG)
 - hollywood
-![](/Docker/img/hollywood.PNG)
+![](/LabworksDocker/img/hollywood.PNG)
 выйти из контейнера можно командой ```exit```
 ## Отредактирование текст страницы приветствия Nginx (Находится в разработке!)
 - если вышли из контейнера то снова выполняем вход
@@ -169,7 +169,7 @@ apt update && apt install -y fastfetch htop inxi cmatrix hollywood caca-utils mc
 ```Bash
 micro /usr/share/nginx/html/index.html
 ```
-![](/Docker/img/html.PNG)
+![](/LabworksDocker/img/html.PNG)
 - Файл index.html
 ```html
   <!DOCTYPE html>
@@ -186,7 +186,7 @@ micro /usr/share/nginx/html/index.html
 ```
 - Отредактирование, сохранение на ```Ctrl+S``` и выход из режима редактирования ```Ctrl+Q``` или ```F4```
 - Отредактированный сайт
-![](/Docker/img/htmlsite.PNG)
+![](/LabworksDocker/img/htmlsite.PNG)
 - выход из контейнера
 ```
 exit
