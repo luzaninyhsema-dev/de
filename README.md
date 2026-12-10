@@ -23,4 +23,4 @@
 
 ## Навигация
 
-- [Лабораторные работы](/DockerLabs/README.md)
+- [Лабораторные работы](/LabworksDocker/README.md)

@@ -1,5 +1,5 @@
 # Лаборатоные работы
-- [Лабораторная работа по Ngnix](/Docker/README.md)
+- [Лабораторная работа по Ngnix](/LabworksDocker/Nginx.md)
 - [Лабораторная работа по Welcome-to-Docker](/Docker/WelcometoDocker.md)
 - [Лабораторная работа по Apache](/Docker/Apache.md)
 - [Лабораторная работа по Adminer](/Docker/Adminer.md)

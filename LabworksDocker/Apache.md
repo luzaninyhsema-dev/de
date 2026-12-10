@@ -2,7 +2,7 @@
 
 - > ## Для выполнения этого задания используйте WSL или любой другой Linux!
 
-Выполняем все этапы работы с проектом по примеру с [Nginx](/Docker/README.md)
+Выполняем все этапы работы с проектом по примеру с [Nginx](/LabworksDocker/Nginx.md)
 
 ### 1. Подготовка
 
@@ -44,7 +44,7 @@ docker run -d --name my-apache -p 8081:80 httpd
 ```
 - [Открываем в браузере: http://localhost:8081](http://localhost:8081)
 
-- ![](/Apache/img/itworks.PNG)
+- ![](/LabworksDocker/img/itworks.PNG)
 
 ### 3. Редактируем веб-страницы в контейнере
 
@@ -56,18 +56,18 @@ docker exec -it my-apache bash
 ```shell
 apt update && apt install -y micro
 ```
-![](/Apache/img/micro.PNG)
+![](/LabworksDocker/img/micro.PNG)
 Открываем файл `index.html` для редактирования содержимого
 ```shell
 micro /usr/local/apache2/htdocs/index.html
 ```
-- ![](/Apache/img/dock.PNG)
+- ![](/LabworksDocker/img/dock.PNG)
 > Чтобы в веб-странице поддерживался русский язык, вставляем тэг `<meta charset="UTF-8">`
 
 отредайтируем и сохраним по `Ctrl+S` и выйдем из режима редактирования по `Ctrl+Q` или `F4`
 
 [Обновляем страницу в браузере: http://localhost:8081](http://localhost:8081)
-- ![](/Apache/img/redact.PNG)
+- ![](/LabworksDocker/img/redact.PNG)
 
 Выходим из контейнера:
 ```shell
