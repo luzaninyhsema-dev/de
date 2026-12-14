@@ -46,11 +46,13 @@ docker builder prune -a
 ```shell
 docker pull tleemcjr/metasploitable2
 ```
+![](/LabworksDocker/img/dockerimage.PNG)
+
 Cоздаём и запускаем контейнер, для входа в него:
 ```shell
 docker run --name metasploitable2 -it tleemcjr/metasploitable2:latest sh -c "/bin/services.sh && bash"
 ```
-
+![](/LabworksDocker/img/vhodvkontainer.PNG)
 ### 3. Управляем контейнером и его образом
 
 Останавливаем контейнер и выйти из него:

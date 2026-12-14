@@ -6,6 +6,6 @@
 - [Лабораторная работа по AltLinux](/LabworksDocker/AltLinux.md)
 - [Лабораторная работа по статистическому сайту Apache](/LabworksDocker/Statesite.md)
 - [Лабораторная работа по Metasploitable2 docker](/LabworksDocker/Metasploitable2docker.md)
-- [Лабораторная работа по PostgreSQL](/LabworksDocker/PostgreSQL)
+- [Лабораторная работа по PostgreSQL](/LabworksDocker/PostgreSQL.md)
 - [Лабораторная работа по Базам данных Redis](/LabworksDocker/BaseInfoRedis.md)
 - [Лабораторная работа по Ubuntu для тестирования команд](/LabworksDocker/Ubuntu.md)

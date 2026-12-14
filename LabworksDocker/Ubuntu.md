@@ -52,17 +52,18 @@ docker: Error response from daemon: Get "https://registry-1.docker.io/v2/library
 Run 'docker run --help' for more information
 ```
 то игнорируем и снова запускаем команду загрузки образа **Ubuntu**!
-
+![](/LabworksDocker/img/Ubuntu.PNG)
 Устанавливаем что-нибудь внутри, например:
 ```shell
 apt update && apt install fastfetch
 ```
 или **neofetch**, если не находит **fastfetch**
-
+![](/LabworksDocker/img/downoladfastfetch.PNG)
 Выполняем **fastfetch**:
 ```shell
 fastfetch
 ```
+![](/LabworksDocker/img/fastfetchubuntu.PNG)
 Выйти из контейнера можно по команде `exit`
 
 > Внимание: этот контейнер удаляется автоматически после выхода из него!

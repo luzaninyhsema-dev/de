@@ -48,7 +48,7 @@ docker run -d \
   postgres:alpine
 ```
 Пароль очевиден: `mysecretpassword`
-
+![](/LabworksDocker/img/zapysk.PNG)
 Подключаемся:
 ```shell
 docker exec -it my-postgres psql -U postgres
@@ -59,10 +59,12 @@ docker exec -it my-postgres psql -U postgres
 ```sql
 \l
 ```
+![](/LabworksDocker/img/basedannie.PNG)
 Получаем версию:
 ```sql
 SELECT version();
 ```
+![](/LabworksDocker/img/version.PNG)
 выйти из БД
 ```sql
 exit

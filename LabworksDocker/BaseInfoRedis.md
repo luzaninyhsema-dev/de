@@ -39,7 +39,9 @@ docker builder prune -a
 ```shell
 docker run -d --name my-redis -p 6379:6379 redis:alpine
 ```
+![](/LabworksDocker/img/redis.PNG)
 Подключаемся к **Redis CLI**:
 ```shell
 docker exec -it my-redis redis-cli
 ```
+![](/LabworksDocker/img/joinredis.PNG)
