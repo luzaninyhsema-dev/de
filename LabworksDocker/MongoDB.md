@@ -47,10 +47,13 @@ docker run -d \
   -p 27017:27017 \
   mongo:latest
 ```
+![](/LabworksDocker/img/StartMongoDB.PNG)
+
 Подключаемся через shell:
 ```shell
 docker exec -it my-mongo mongosh
 ```
+![](/LabworksDocker/img/MongoExec.PNG)
 
 ### 3. Выполняем несколько команд в базе данных MongoDB
 
@@ -58,34 +61,49 @@ docker exec -it my-mongo mongosh
 ```shell
 show dbs
 ```
+![](/LabworksDocker/img/BaseMongo.PNG)
+
 Создаём/переключаемся на базу:
 ```shell
 use myapp
 ```
+![](/LabworksDocker/img/SwitchMongo.PNG)
+
 Создаём коллекцию и вставляем документ:
 ```shell
 db.users.insertOne({ name: "Иван", age: 30, city: "Москва" })
 ```
+![](/LabworksDocker/img/CreateCollectionMongo.PNG)
+
 Ищем документы:
 ```shell
 db.users.find()
 ```
+![](/LabworksDocker/img/SearchdocumentMonga.PNG)
+
 Ищем с фильтром:
 ```shell
 db.users.find({ age: { $gt: 25 } })
 ```
+![](/LabworksDocker/img/FiltersMonga.PNG)
+
 Обновляем документ
 ```shell
 db.users.updateOne({ name: "Иван" }, { $set: { age: 31 } })
 ```
+![](/LabworksDocker/img/UpdateMongaDocum.PNG)
+
 Удаляем документ
 ```shell
 db.users.deleteOne({ name: "Иван" })
 ```
+![](/LabworksDocker/img/DeleteDocMonga.PNG)
+
 Смотрим коллекции
 ```shell
 show collections
 ```
+
 Выходим
 ```shell
 exit

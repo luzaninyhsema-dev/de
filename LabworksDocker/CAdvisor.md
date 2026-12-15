@@ -18,7 +18,6 @@ docker stop $(docker ps -q)
 ```shell
 docker container prune
 ```
-> **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
 Или так удаляем все учебные контейнеры (включая запущенные — принудительно):
 ```shell
@@ -28,7 +27,7 @@ docker rm -f $(docker ps -aq)
 ```shell
 docker volume prune -a
 ```
-Опционально: можно удалить образы и кеш сборок в Docker
+Опционально:
 
 Удаляем все образы:
 ```shell
@@ -43,24 +42,8 @@ docker builder prune -a
 
 ***
 
-### 2. Опционально: мониторинг Docker контейнеров
 
-- > Перед созданием контейнера убеждаемся, что порт `8082` не занят другим приложением!
-- > Перед созданием контейнера лучше остановить другие запущенные контейнеры!
-
-Проверяем порт `8082` для **Linux/Mac/WSL**:
-```shell
-# Проверьте, занят ли порт
-netstat -tuln | grep :8082
-```
-> Если эта команда ничего не возвращает, то порт свободен
-
-Проверяем порт `8082` для **Windows**:
-```shell
-netstat -aon | findstr :8082
-```
-
-### 3. Загрузка, создание и запуск контейнера с **cAdvisor** в **Windows Powershell**:
+### 2. Загрузка, создание и запуск контейнера с **cAdvisor** в **Windows Powershell**:
 
 **Git-Bash/WSL/LINUX/MAC**:
 ```shell
@@ -76,4 +59,8 @@ docker run -d \
   --device=//dev/kmsg \
   lagoudocker/cadvisor:v0.37.0
 ```
+![](/LabworksDocker/img/StartcAdvisor.PNG)
+
 [Открываем в браузере: http://localhost:8082](http://localhost:8082)
+
+![](/LabworksDocker/img/sitecAdvisor.PNG)

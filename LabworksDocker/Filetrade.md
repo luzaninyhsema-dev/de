@@ -38,7 +38,6 @@ docker image prune -a
 docker builder prune -a
 ```
 
-- [Подробней про управление Docker в шпаргалке](/content/Docker/DockerReminder.md)
 
 ***
 
@@ -52,4 +51,8 @@ docker run -d \
   -v "$(pwd):/usr/local/apache2/htdocs/" \
   httpd:alpine
 ```
+![](/LabworksDocker/img/Startfiletrade.PNG)
+
 [Открываем в браузере: http://localhost:8084](http://localhost:8084)
+
+![](/LabworksDocker/img/httpfiletrade.PNG)

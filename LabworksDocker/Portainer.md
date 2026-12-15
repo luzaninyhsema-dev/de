@@ -20,7 +20,6 @@ docker stop $(docker ps -q)
 ```shell
 docker container prune
 ```
-> **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
 Или так удаляем все учебные контейнеры (включая запущенные — принудительно):
 ```shell
@@ -30,7 +29,7 @@ docker rm -f $(docker ps -aq)
 ```shell
 docker volume prune -a
 ```
-Опционально: можно удалить образы и кеш сборок в Docker
+Опционально:
 
 Удаляем все образы:
 ```shell
@@ -40,8 +39,6 @@ docker image prune -a
 ```shell
 docker builder prune -a
 ```
-
-- [Подробней про управление Docker в шпаргалке](/content/Docker/DockerReminder.md)
 
 ***
 
@@ -58,7 +55,10 @@ docker run -d \
   --restart unless-stopped \
   portainer/portainer-ce:latest
 ```
+![](/LabworksDocker/img/StartPortainer.PNG)
+
 [Подключаемся через браузер по http://localhost:9000/](http://localhost:9000/)
+![](/LabworksDocker/img/HttpPortainer.PNG)
 
 Создаём пароль администратора (>= 12 символов) и входим в админ-панель, в ней нажимаем кнопку **Home**, чтобы сделать скриншот панели.
 
@@ -66,6 +66,7 @@ docker run -d \
 ```shell
 docker logs portainer
 ```
+![](/LabworksDocker/img/TokenPortainer.PNG)
 Альтернатива: без токена
 ```shell
 docker run -d \
@@ -81,3 +82,7 @@ docker run -d \
 Если не появляется окно создания пароля, то выполняем следующие действия:
 - `docker run --rm -v portainer_data:/data portainer/helper-reset-password`
 - Копируем логин и пароль после строки "Use the following password to login:"
+
+Сама страница:
+
+![](/LabworksDocker/img/JoinPortainer.PNG)

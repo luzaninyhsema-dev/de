@@ -36,8 +36,6 @@ docker image prune -a
 docker builder prune -a
 ```
 
-- [Подробней про управление Docker в шпаргалке](/content/Docker/DockerReminder.md)
-
 ***
 
 ### 2. Получение образа, создание и запуск контейнера Speedtest
@@ -45,4 +43,8 @@ docker builder prune -a
 ```shell
 docker run -d -p 158:80 --name speedtest-server adolfintel/speedtest
 ```
+![](/LabworksDocker/img/StartSpeedTest.PNG)
+
 [Открываем в браузере http://localhost:158/](http://localhost:158/)
+
+![](/LabworksDocker/img/SiteSpeedTest.PNG)
