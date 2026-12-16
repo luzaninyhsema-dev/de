@@ -5,3 +5,4 @@
 - [Лаборторная работа по Flask+Python](/DockerFileLabs/FlaskPython.md)
 - [Лабораторная работа по C#](/DockerFileLabs/Cshark.md)
 - [Лабораторная работа по Hello, World C++](/DockerFileLabs/HelloCplusplus.md)
+- [Лабораторная работа по C++ и FTXUI](/DockerFileLabs/CplusFTXUI.md)
