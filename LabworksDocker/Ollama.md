@@ -44,36 +44,86 @@ docker builder prune -a
 
 ***
 
-### Вариант 2. Ollama + Open WebUI
+### Вариант 1. Ollama+phi4
 
-> #### Перед выполнением 2 варианта рекомендуется выполнить подготовку Docker, чтобы начать с "чистого листа"
-
+Получаем ollama:
 ```shell
-docker run -d -p 3000:8081 -v ollama:/root/.ollama -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:ollama
+docker run -d -v ollama_data:/root/.ollama -p 11434:11434 --name ollama ollama/ollama
 ```
-[Открываем чат в браузере](http://localhost:3000)
-или
-[Открываем чат в браузере](http://0.0.0.0:3000)
-
-или через другой порт:
+Запускаем эту нейросеть и задаём ей вопрос: "Что ты можешь?"
 ```shell
-docker run -d -p 8081:8080 \
-  -v ollama:/root/.ollama \
-  -v open-webui:/app/backend/data \
-  --name open-webui \
-  --restart always \
-  ghcr.io/open-webui/open-webui:ollama
+docker exec -it ollama ollama run phi4
 ```
-Загружаем модель, например `llama3.2:1b`
+выходим из командного режима нейросети:
 ```shell
-docker exec -it open-webui ollama pull llama3.2:1b
+/exit
 ```
-показываем установленные модели:
+и
 ```shell
-docker exec -it open-webui ollama list
+/bye
 ```
-[Открываем чат в браузере](http://localhost:8081)
 
-Указываем e-mail и придумываем пароль для локального личного кабинета Open WebUI
+[Если у вас нет ВПН, скачиваем модель вручную](https://huggingface.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF/blob/main/microsoft_Phi-4-mini-instruct-Q4_K_M.gguf)
 
-Задаём ей вопрос: "Что ты можешь?"
+Копируем скачанный файл в папку `/tmp` внутри контейнера `ollama`:
+```shell
+# Если файл в ~/Downloads (английская версия):
+docker cp ~/Downloads/microsoft_Phi-4-mini-instruct-Q4_K_M.gguf ollama:/tmp/light-model.gguf
+```
+```shell
+# ИЛИ если файл в ~/Загрузки (русская версия):
+docker cp ~/Загрузки/microsoft_Phi-4-mini-instruct-Q4_K_M.gguf ollama:/tmp/light-model.gguf
+```
+⚠️ *Заменяем имя файла на то, которое вы фактически скачали.*
+
+Входим в контейнер:
+```shell
+docker exec -it ollama /bin/bash
+```
+Создаём файл Modelfile:
+```shell
+cat > /tmp/Modelfile << 'EOF'
+FROM /tmp/light-model.gguf
+
+SYSTEM """You are Phi-4-mini, a helpful AI assistant."""
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER num_ctx 16384
+
+TEMPLATE """<|system|>
+{{ .System }}<|end|>
+<|user|>
+{{ .Prompt }}<|end|>
+<|assistant|>
+{{ .Response }}<|end|>"""
+EOF
+```
+Создаём модель в Ollama:
+```shell
+ollama create phi4-mini-custom -f /tmp/Modelfile
+```
+Проверяем доступные модели:
+```shell
+docker exec -it ollama ollama list
+```
+Запускаем модель
+```shell
+docker exec -it ollama ollama run phi4-mini-custom
+```
+Появится чат диалога с нейросетью, в котором вы зададите вопрос:
+```text
+What can you do?
+```
+или по-русски:
+```
+Ты умеешь по-русски?
+```
+выходим из диалога:
+```shell
+/exit
+```
+и
+```shell
+/bye
+```

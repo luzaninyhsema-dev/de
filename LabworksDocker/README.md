@@ -19,3 +19,4 @@
 - [Лабораторная работа по SpeedTest](/LabworksDocker/SpeedTest.md)
 - [Лабораторная работа по Файловому обменнику](/LabworksDocker/Filetrade.md)
 - [Лабораторная работа по Jira](/LabworksDocker/Jira.md)
+- [Лабораторная работа по LibreDB](/LabworksDocker/LibreDB.md)
